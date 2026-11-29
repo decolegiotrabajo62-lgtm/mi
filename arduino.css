@@ -1,0 +1,44 @@
+body{
+    background-image: url("descarga (7).jpg");
+    background-size: cover;
+}
+.ar{
+    text-align: center;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+}
+.boton{
+    background-color:rgb(43, 99, 151);
+    background-size: 25px;
+    color:rgb(255, 255, 255);
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: "Jost", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+.boton:hover{
+    background-color: rgb(69, 140, 207);
+    transform: scale(1.1);
+} 
+.volver{
+    padding: 10px 20px;
+    background-color: rgb(43, 99, 151);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition:  0.3s ease;
+}
+.volver:hover{
+    background-color:  rgb(11, 11, 98);
+    transform: scale(1.1);
+}   
